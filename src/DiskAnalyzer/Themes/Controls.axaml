@@ -1,0 +1,93 @@
+<Styles xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:controls="clr-namespace:DiskAnalyzer.Controls">
+  <Style Selector="Window">
+    <Setter Property="Background" Value="{DynamicResource Brush.WindowBackground}" />
+  </Style>
+
+  <Style Selector="Button">
+    <Setter Property="Background" Value="{DynamicResource Brush.PanelElevated}" />
+    <Setter Property="BorderBrush" Value="{DynamicResource Brush.PanelBorder}" />
+    <Setter Property="BorderThickness" Value="1" />
+    <Setter Property="Foreground" Value="{DynamicResource Brush.TextPrimary}" />
+    <Setter Property="CornerRadius" Value="8" />
+    <Setter Property="Padding" Value="14,6" />
+    <Setter Property="FontFamily" Value="{DynamicResource Font.Display}" />
+    <Setter Property="FontSize" Value="13" />
+  </Style>
+
+  <Style Selector="Button:pointerover">
+    <Setter Property="Background" Value="{DynamicResource Brush.PanelBorder}" />
+  </Style>
+
+  <Style Selector="Button:pressed">
+    <Setter Property="Background" Value="{DynamicResource Brush.Panel}" />
+  </Style>
+
+  <Style Selector="Button.primary">
+    <Setter Property="Background" Value="{DynamicResource Brush.Accent}" />
+    <Setter Property="Foreground" Value="#0C1A13" />
+    <Setter Property="BorderBrush" Value="{DynamicResource Brush.AccentStrong}" />
+  </Style>
+
+  <Style Selector="Button.primary:pointerover">
+    <Setter Property="Background" Value="{DynamicResource Brush.AccentStrong}" />
+  </Style>
+
+  <Style Selector="Button.breadcrumb">
+    <Setter Property="Background" Value="{DynamicResource Brush.PanelElevated}" />
+    <Setter Property="BorderThickness" Value="0" />
+    <Setter Property="CornerRadius" Value="12" />
+    <Setter Property="Padding" Value="10,4" />
+  </Style>
+
+  <Style Selector="Button.breadcrumb:pointerover">
+    <Setter Property="Background" Value="{DynamicResource Brush.PanelBorder}" />
+  </Style>
+
+  <Style Selector="ListBox">
+    <Setter Property="Background" Value="Transparent" />
+    <Setter Property="BorderThickness" Value="0" />
+  </Style>
+
+  <Style Selector="ListBoxItem">
+    <Setter Property="Padding" Value="10,6" />
+    <Setter Property="Background" Value="Transparent" />
+  </Style>
+
+  <Style Selector="ListBoxItem:selected">
+    <Setter Property="Background" Value="{DynamicResource Brush.PanelBorder}" />
+  </Style>
+
+  <Style Selector="ListBoxItem:pointerover">
+    <Setter Property="Background" Value="{DynamicResource Brush.PanelElevated}" />
+  </Style>
+
+  <Style Selector="ProgressBar">
+    <Setter Property="Background" Value="{DynamicResource Brush.PanelElevated}" />
+    <Setter Property="Foreground" Value="{DynamicResource Brush.AccentCool}" />
+  </Style>
+
+  <Style Selector="ComboBox">
+    <Setter Property="Background" Value="{DynamicResource Brush.PanelElevated}" />
+    <Setter Property="BorderBrush" Value="{DynamicResource Brush.PanelBorder}" />
+    <Setter Property="BorderThickness" Value="1" />
+    <Setter Property="CornerRadius" Value="8" />
+    <Setter Property="Padding" Value="10,4" />
+  </Style>
+
+  <Style Selector="controls|RadialGraphControl">
+    <Setter Property="Cursor" Value="Hand" />
+    <Setter Property="InnerHoleRatio" Value="0.18" />
+    <Setter Property="RingGap" Value="2" />
+    <Setter Property="SegmentGap" Value="1.2" />
+    <Setter Property="OuterPadding" Value="12" />
+    <Setter Property="MaxDepth" Value="6" />
+    <Setter Property="MinSweepAngle" Value="0.8" />
+    <Setter Property="SeparatorColor" Value="{DynamicResource Color.GraphSeparator}" />
+    <Setter Property="SelectionStrokeColor" Value="{DynamicResource Color.GraphSelection}" />
+    <Setter Property="HoverStrokeColor" Value="{DynamicResource Color.GraphHover}" />
+    <Setter Property="SelectionStrokeThickness" Value="2" />
+    <Setter Property="HoverStrokeThickness" Value="1.5" />
+  </Style>
+</Styles>

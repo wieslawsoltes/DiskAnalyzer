@@ -1,0 +1,10 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:views="clr-namespace:DiskAnalyzer.Views"
+        x:Class="DiskAnalyzer.Views.MainWindow"
+        Title="Disk Analyzer"
+        Width="1280" Height="820"
+        MinWidth="980" MinHeight="680"
+        Background="{DynamicResource Brush.WindowBackground}">
+  <views:MainView />
+</Window>

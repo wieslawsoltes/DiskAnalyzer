@@ -1,0 +1,39 @@
+<ResourceDictionary xmlns="https://github.com/avaloniaui"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <Color x:Key="Color.WindowBackground.Top">#2B2F3B</Color>
+  <Color x:Key="Color.WindowBackground.Bottom">#1F232D</Color>
+  <Color x:Key="Color.Panel">#2F3442</Color>
+  <Color x:Key="Color.PanelElevated">#3A4050</Color>
+  <Color x:Key="Color.PanelBorder">#434A5C</Color>
+  <Color x:Key="Color.Accent">#6BE7B6</Color>
+  <Color x:Key="Color.AccentStrong">#45F2C1</Color>
+  <Color x:Key="Color.AccentCool">#5AD0FF</Color>
+  <Color x:Key="Color.TextPrimary">#E8EBF3</Color>
+  <Color x:Key="Color.TextSecondary">#B3BCCB</Color>
+  <Color x:Key="Color.TextMuted">#8F98A8</Color>
+  <Color x:Key="Color.GraphSeparator">#222733</Color>
+  <Color x:Key="Color.GraphSelection">#F7F8FB</Color>
+  <Color x:Key="Color.GraphHover">#FDD26E</Color>
+  <Color x:Key="Color.StatusGood">#67E0A4</Color>
+  <Color x:Key="Color.StatusWarn">#F5C76A</Color>
+
+  <LinearGradientBrush x:Key="Brush.WindowBackground" StartPoint="0,0" EndPoint="0,1">
+    <GradientStop Color="{DynamicResource Color.WindowBackground.Top}" Offset="0" />
+    <GradientStop Color="{DynamicResource Color.WindowBackground.Bottom}" Offset="1" />
+  </LinearGradientBrush>
+
+  <SolidColorBrush x:Key="Brush.Panel" Color="{DynamicResource Color.Panel}" />
+  <SolidColorBrush x:Key="Brush.PanelElevated" Color="{DynamicResource Color.PanelElevated}" />
+  <SolidColorBrush x:Key="Brush.PanelBorder" Color="{DynamicResource Color.PanelBorder}" />
+  <SolidColorBrush x:Key="Brush.Accent" Color="{DynamicResource Color.Accent}" />
+  <SolidColorBrush x:Key="Brush.AccentStrong" Color="{DynamicResource Color.AccentStrong}" />
+  <SolidColorBrush x:Key="Brush.AccentCool" Color="{DynamicResource Color.AccentCool}" />
+  <SolidColorBrush x:Key="Brush.TextPrimary" Color="{DynamicResource Color.TextPrimary}" />
+  <SolidColorBrush x:Key="Brush.TextSecondary" Color="{DynamicResource Color.TextSecondary}" />
+  <SolidColorBrush x:Key="Brush.TextMuted" Color="{DynamicResource Color.TextMuted}" />
+  <SolidColorBrush x:Key="Brush.GraphSeparator" Color="{DynamicResource Color.GraphSeparator}" />
+  <SolidColorBrush x:Key="Brush.GraphSelection" Color="{DynamicResource Color.GraphSelection}" />
+  <SolidColorBrush x:Key="Brush.GraphHover" Color="{DynamicResource Color.GraphHover}" />
+  <SolidColorBrush x:Key="Brush.StatusGood" Color="{DynamicResource Color.StatusGood}" />
+  <SolidColorBrush x:Key="Brush.StatusWarn" Color="{DynamicResource Color.StatusWarn}" />
+</ResourceDictionary>
